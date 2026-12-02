@@ -1,23 +1,23 @@
-# 🚀 LeetCode Solutions in Python & Java
+# LeetCode Solutions in Python & Java
 
 This repository contains my solutions to various **LeetCode problems**, implemented in **Python** and **Java**.  
 The goal is to practice **data structures & algorithms (DSA)**, improve problem-solving skills, and prepare for coding interviews.
 
 ---
 
-## 📌 Features
-- ✅ Solutions in both **Python** and **Java**
-- ✅ Well-structured & readable code
-- ✅ Includes comments & explanations
-- ✅ Growing collection of problems
+## Features
+-  Solutions in both **Python** and **Java**
+-  Well-structured & readable code
+-  Includes comments & explanations
+-  Growing collection of problems
 
 ---
 
-## 🗂️ Folder Structure
+## Folder Structure
 
 ---
 
-## 📖 Problems Covered
+## Problems Covered
 | # | Problem | Python | Java | Difficulty |
 |---|----------|--------|------|------------|
 | 88 | Merge Sorted Array | [✅](python/88_merge_sorted_array.py) | [✅](java/MergeSortedArray.java) | Easy |
@@ -26,7 +26,7 @@ The goal is to practice **data structures & algorithms (DSA)**, improve problem-
 
 ---
 
-## ⚡ How to Run
+## How to Run
 
 ### Python
 ```bash
